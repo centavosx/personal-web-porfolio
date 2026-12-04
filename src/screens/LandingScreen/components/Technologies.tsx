@@ -16,6 +16,7 @@ const categoryLabels: Partial<Record<Technology["category"], string>> = {
   styling: "Styling",
   tests: "Testing",
   web3: "Web3",
+  ai: "AI",
 };
 
 export type TechnologiesProps = {
