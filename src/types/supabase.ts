@@ -219,7 +219,8 @@ export type Database = {
         | "state"
         | "styling"
         | "tests"
-        | "web3";
+        | "web3"
+        | "ai";
     };
     CompositeTypes: {
       [_ in never]: never;
